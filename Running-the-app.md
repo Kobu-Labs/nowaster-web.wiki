@@ -1,5 +1,8 @@
 
 # Running locally from published containers (**suggested**)
+**WARNING!!!!** as of now due to limitations of nextjs env var bundling, the BACKEND_PORT and BACKEND_ADDRESS cannot be changed as its baked into the frontend container. The backend container must be available at localhost:4005/api, otherwise frontend will not be able to reach it.
+
+
 We provide a way to run the application without the need to download the source code. The packages can be pulled from Github Container Registry via the following `docker-compose.yaml`
 
 ```yaml
