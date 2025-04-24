@@ -1,1 +1,1 @@
-[running the app](https://github.com/Kobu-Labs/nowaster-web/wiki/Running-the-app)
+-
